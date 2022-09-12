@@ -81,7 +81,7 @@ See also : #issue, ...(참고 이슈, 생략 가능)
 <br><br>
 
 ## 3. Coding Style 관련
-- JAVA : [Google Coding Style](https://google.github.io/styleguide/javaguide.html)
+- PYTHON : [PEP8](https://peps.python.org/pep-0008/)
 
 - JavaScript : [Google Coding Style](https://google.github.io/styleguide/jsguide.html)
 
