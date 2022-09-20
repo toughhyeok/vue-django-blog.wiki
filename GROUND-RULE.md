@@ -2,11 +2,11 @@
 ## 1. Branch 관련
 - 기본 브랜치
 
-  - master : 서버 Release를 위해 사용되는 브랜치
+  - ops-main : 서버 Release를 위해 사용되는 브랜치
 
-  - develop : 개발용 브랜치
+  - dev-main : 개발용 브랜치
 
-  - feature_[기능] : 특정 기능 개발 브랜치
+  - feat_ [기능] : 특정 기능 개발 브랜치
 
   - hotfix_[버그] : 심각한 버그 수정
 
@@ -16,23 +16,23 @@
 
   - docs_[문서] : 개발 문서
 
-- 메인 브랜치(master, develop) 을 제외한 브랜치는 merge 후 제거합니다.
+- 메인 브랜치(ops-main, dev-main) 을 제외한 브랜치는 merge 후 제거합니다.
 
 - hotfix 브랜치 merge 후에 파생 브랜치들은 merge 작업을 수행합니다.
 
 - merge 순서
 
-  - master ← develop
+  - ops-main ← dev-main
 
-  - develop ← feature
+  - dev-main ← feature
 
-  - develop ← fix
+  - dev-main ← fix
 
-  - develop ← refac
+  - dev-main ← refac
 
-  - develop ← docs
+  - dev-main ← docs
 
-  - master ← hotfix
+  - ops-main ← hotfix
 
 <br><br>
 
@@ -113,7 +113,7 @@ See also : #issue, ...(참고 이슈, 생략 가능)
 
 ## 6. Main Branch Protection Rule 
 
-- [X] Branch name pattern : develop
+- [X] Branch name pattern : ops-main, dev-main
   - protection Rule을 적용할 브랜치
 
 - [X] Require a pull request before merging
